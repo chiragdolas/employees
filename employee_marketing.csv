@@ -1,0 +1,11 @@
+employee_id,employee_name,department,salary,hire_date,city,performance_rating
+1,Rahul Sharma,Marketing,61000,15-03-2021,Mumbai,1
+2,Deepika Pandey,Marketing,58000,20-06-2020,Delhi,1
+3,Ravi Gupta,Marketing,54000,15-02-2021,Hyderabad,1
+4,Suresh Iyer,Marketing,78000,01-09-2019,Chennai,1
+5,Aarti Desai,Marketing,63000,11-05-2017,Bengaluru,1
+6,Neeraj Malhotra,Marketing,62000,19-07-2020,Pune,1
+7,Kavita Joshi,Marketing,67000,17-11-2017,Kolkata,1
+8,Pooja Reddy,Marketing,61000,10-08-2018,Hyderabad,3
+9,Rohan Singh,Marketing,64000,05-10-2019,Jaipur,2
+10,Shivam Kapoor,Marketing,68000,22-04-2016,Ahmedabad,5

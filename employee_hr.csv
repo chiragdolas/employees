@@ -1,0 +1,11 @@
+employee_id,employee_name,department,salary,hire_date,city,performance_rating
+1,Rahul Sharma,HR,60000,2021-03-15,Mumbai,4
+2,Pooja Reddy,HR,60000,2018-08-10,Hyderabad,3
+3,Ravi Gupta,HR,56000,2021-02-15,Hyderabad,2
+4,Aarti Desai,HR,63000,2017-05-11,Bengaluru,3
+5,Neeraj Malhotra,HR,65000,2020-07-19,Pune,4
+6,Kavita Joshi,HR,67000,2017-11-17,Kolkata,4
+7,Pooja Reddy,HR,60000,2018-08-10,Hyderabad,3
+8,Rohan Singh,HR,63000,2019-10-05,Jaipur,2
+9,Anil Mehta,HR,69000,2020-01-22,Ahmedabad,5
+10,Shivam Kapoor,HR,68000,2016-04-22,Ahmedabad,5
